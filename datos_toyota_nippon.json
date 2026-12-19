@@ -15652,6 +15652,41 @@
     "estado": "EN VIAJE"
   },
   {
+    "vin": "8AJ1A3AV5V3932678",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "AMIUN S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "8AJ2A3AV2V4060202",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "AMIUN S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "9BRBZ3BE0V4090736",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "AMIUN S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "9BRK4AAG2V0260513",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "AMIUN S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "9BRK4AAG5V0255953",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "AMIUN S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
     "vin": "8AJAA3AVXV4200427",
     "fechaCarga": null,
     "fechaArribo": null,
@@ -15736,20 +15771,6 @@
     "estado": "PENDIENTE"
   },
   {
-    "vin": "8AJ1A3AV5V3932678",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "AMIUN S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
-    "vin": "8AJ2A3AV2V4060202",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "AMIUN S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
     "vin": "8AJ7ACBR5V2957047",
     "fechaCarga": null,
     "fechaArribo": null,
@@ -15758,13 +15779,6 @@
   },
   {
     "vin": "9BRAA8AF9V3037243",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "AMIUN S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
-    "vin": "9BRBZ3BE0V4090736",
     "fechaCarga": null,
     "fechaArribo": null,
     "dealer": "AMIUN S.A.",
@@ -15807,20 +15821,6 @@
   },
   {
     "vin": "9BRKZAAG8T0765518",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "AMIUN S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
-    "vin": "9BRK4AAG2V0260513",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "AMIUN S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
-    "vin": "9BRK4AAG5V0255953",
     "fechaCarga": null,
     "fechaArribo": null,
     "dealer": "AMIUN S.A.",
@@ -42589,55 +42589,55 @@
   },
   {
     "vin": "8AJBA3FS2V0421174",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "AUTOLUX S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
-    "vin": "8AJBA3FS6V0421162",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "AUTOLUX S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJCB3DDXT3933458",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "AUTOLUX S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJCB3DD2T3933518",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "AUTOLUX S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJCB3DD4T3933519",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "AUTOLUX S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJDB3CD2T6620747",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "AUTOLUX S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJDB3CD2T6620778",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "AUTOLUX S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJDB3CD3T6620823",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "AUTOLUX S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "8AJBA3FS6V0421162",
     "fechaCarga": null,
     "fechaArribo": null,
     "dealer": "AUTOLUX S.A.",
@@ -61740,6 +61740,34 @@
     "estado": "EN VIAJE"
   },
   {
+    "vin": "8AJKA3CD1T8146143",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "AUTOS DEL SUR S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "8AJLA3CV8V3000304",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "AUTOS DEL SUR S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "9BRAA8AF1V3040573",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "AUTOS DEL SUR S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "9BRKB3F37V8401178",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "AUTOS DEL SUR S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
     "vin": "8AJBA3CD3T8018924",
     "fechaCarga": null,
     "fechaArribo": null,
@@ -61789,20 +61817,6 @@
     "estado": "PENDIENTE"
   },
   {
-    "vin": "8AJKA3CD1T8146143",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "AUTOS DEL SUR S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
-    "vin": "8AJLA3CV8V3000304",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "AUTOS DEL SUR S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
     "vin": "8AJLA3CV9V3000294",
     "fechaCarga": null,
     "fechaArribo": null,
@@ -61831,13 +61845,6 @@
     "estado": "PENDIENTE"
   },
   {
-    "vin": "9BRAA8AF1V3040573",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "AUTOS DEL SUR S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
     "vin": "9BRAA8AF3V3038565",
     "fechaCarga": null,
     "fechaArribo": null,
@@ -61853,13 +61860,6 @@
   },
   {
     "vin": "9BRB43BE5V2266674",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "AUTOS DEL SUR S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
-    "vin": "9BRKB3F37V8401178",
     "fechaCarga": null,
     "fechaArribo": null,
     "dealer": "AUTOS DEL SUR S.A.",
@@ -79471,6 +79471,41 @@
     "estado": "EN VIAJE"
   },
   {
+    "vin": "8AJCB3DB1T5748055",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "CATRIEL MAPU S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "8AJCB3DB2T5748033",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "CATRIEL MAPU S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "8AJCB3DB2T5748047",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "CATRIEL MAPU S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "8AJCB3DB3T5748039",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "CATRIEL MAPU S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "8AJCB3DB3T5748042",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "CATRIEL MAPU S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
     "vin": "8AJBA3CDXT8018449",
     "fechaCarga": null,
     "fechaArribo": null,
@@ -79507,41 +79542,6 @@
   },
   {
     "vin": "8AJCB3DB1T5748038",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "CATRIEL MAPU S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
-    "vin": "8AJCB3DB1T5748055",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "CATRIEL MAPU S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
-    "vin": "8AJCB3DB2T5748033",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "CATRIEL MAPU S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
-    "vin": "8AJCB3DB2T5748047",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "CATRIEL MAPU S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
-    "vin": "8AJCB3DB3T5748039",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "CATRIEL MAPU S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
-    "vin": "8AJCB3DB3T5748042",
     "fechaCarga": null,
     "fechaArribo": null,
     "dealer": "CATRIEL MAPU S.A.",
@@ -83805,62 +83805,62 @@
   },
   {
     "vin": "8AJBA3CD6T8017234",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "CELENTANO MOTORS S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJBA3CD8T8019146",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "CELENTANO MOTORS S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJBA3FS2V0433793",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "CELENTANO MOTORS S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJBA3FS3V0433818",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "CELENTANO MOTORS S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJDB3CD2T6611093",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "CELENTANO MOTORS S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJDB3CD6T6611856",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "CELENTANO MOTORS S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "9BRKB3F3XV8400980",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "CELENTANO MOTORS S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
-    "vin": "9BRKB3F31V8401175",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "CELENTANO MOTORS S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "9BRKB3F35V8400952",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "CELENTANO MOTORS S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "9BRKB3F31V8401175",
     "fechaCarga": null,
     "fechaArribo": null,
     "dealer": "CELENTANO MOTORS S.A.",
@@ -148414,49 +148414,56 @@
     "estado": "EN VIAJE"
   },
   {
-    "vin": "JTMAA7BJ4T4130683",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "HAIMOVICH PARANA S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
     "vin": "8AJAA3AV1V4200378",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "HAIMOVICH PARANA S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJBA3CD9T8015154",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "HAIMOVICH PARANA S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJHA3AV8V4631587",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "HAIMOVICH PARANA S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJJB3DD1T4263252",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "HAIMOVICH PARANA S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJKA3CD4T8148629",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "HAIMOVICH PARANA S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJLA3CV4V3000283",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "HAIMOVICH PARANA S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "8AJ1A3AV9V3932621",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "HAIMOVICH PARANA S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "JTMAA7BJ4T4130683",
     "fechaCarga": null,
     "fechaArribo": null,
     "dealer": "HAIMOVICH PARANA S.A.",
@@ -148478,13 +148485,6 @@
   },
   {
     "vin": "8AJ1A3AV6V3932852",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "HAIMOVICH PARANA S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
-    "vin": "8AJ1A3AV9V3932621",
     "fechaCarga": null,
     "fechaArribo": null,
     "dealer": "HAIMOVICH PARANA S.A.",
@@ -180881,52 +180881,52 @@
   },
   {
     "vin": "8AJAA3AV2V4200406",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "MENDEZ KYOUDAI S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJBA3CD2T8015738",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "MENDEZ KYOUDAI S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJCB3DD9T3932558",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "MENDEZ KYOUDAI S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJHA3AV4V4630940",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "MENDEZ KYOUDAI S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJ1A3AV0V3932782",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "MENDEZ KYOUDAI S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJ7ACBR9V2957066",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "MENDEZ KYOUDAI S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "9BRKB3F33V8400643",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "MENDEZ KYOUDAI S.A.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "9BRKB3F36V8401091",
@@ -183156,17 +183156,24 @@
   },
   {
     "vin": "8AJAA3AV6V4200375",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "MILANESIO S.R.L.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJDB3CD1T6611859",
-    "fechaCarga": null,
+    "fechaCarga": "19/12/2026",
     "fechaArribo": null,
     "dealer": "MILANESIO S.R.L.",
-    "estado": "PENDIENTE"
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "8AJ1A3AV7V3932522",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "MILANESIO S.R.L.",
+    "estado": "EN VIAJE"
   },
   {
     "vin": "8AJDB3CD7T6610943",
@@ -183177,13 +183184,6 @@
   },
   {
     "vin": "8AJHA3AVXV4631560",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "MILANESIO S.R.L.",
-    "estado": "PENDIENTE"
-  },
-  {
-    "vin": "8AJ1A3AV7V3932522",
     "fechaCarga": null,
     "fechaArribo": null,
     "dealer": "MILANESIO S.R.L.",
@@ -210049,6 +210049,104 @@
     "estado": "EN VIAJE"
   },
   {
+    "vin": "8AJCB3DD6T3932629",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "NIPPON CAR S.R.L.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "8AJCB3DD7T3933000",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "NIPPON CAR S.R.L.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "8AJDB3CDXT6611374",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "NIPPON CAR S.R.L.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "8AJDB3CD8T6613558",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "NIPPON CAR S.R.L.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "8AJKA3CDXT8148781",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "NIPPON CAR S.R.L.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "9BRAA8AF8V3037802",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "NIPPON CAR S.R.L.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "9BRKB3F31V8400060",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "NIPPON CAR S.R.L.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "9BRKZAAG2V0774783",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "NIPPON CAR S.R.L.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "8AJBA3FS6V0420464",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "NIPPON CAR S.R.L.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "8AJDB3CD1T6618567",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "NIPPON CAR S.R.L.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "8AJKA3CD1T8147857",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "NIPPON CAR S.R.L.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "8AJKA3CD5T8145514",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "NIPPON CAR S.R.L.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "9BRAA8AFXV3033363",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "NIPPON CAR S.R.L.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "9BRK4AAG7V0251905",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "NIPPON CAR S.R.L.",
+    "estado": "EN VIAJE"
+  },
+  {
     "vin": "8AJAA3AV7V4200398",
     "fechaCarga": null,
     "fechaArribo": null,
@@ -210239,13 +210337,6 @@
   },
   {
     "vin": "8AJDB3CD1T6617743",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "NIPPON CAR S.R.L.",
-    "estado": "PENDIENTE"
-  },
-  {
-    "vin": "8AJDB3CD1T6618567",
     "fechaCarga": null,
     "fechaArribo": null,
     "dealer": "NIPPON CAR S.R.L.",
@@ -210637,13 +210728,6 @@
     "estado": "PENDIENTE"
   },
   {
-    "vin": "8AJKA3CD1T8147857",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "NIPPON CAR S.R.L.",
-    "estado": "PENDIENTE"
-  },
-  {
     "vin": "8AJKA3CD2T8143865",
     "fechaCarga": null,
     "fechaArribo": null,
@@ -210659,13 +210743,6 @@
   },
   {
     "vin": "8AJKA3CD3T8146113",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "NIPPON CAR S.R.L.",
-    "estado": "PENDIENTE"
-  },
-  {
-    "vin": "8AJKA3CD5T8145514",
     "fechaCarga": null,
     "fechaArribo": null,
     "dealer": "NIPPON CAR S.R.L.",
@@ -210756,13 +210833,6 @@
     "estado": "PENDIENTE"
   },
   {
-    "vin": "9BRAA8AF8V3037802",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "NIPPON CAR S.R.L.",
-    "estado": "PENDIENTE"
-  },
-  {
     "vin": "9BRAA8AF9V3032057",
     "fechaCarga": null,
     "fechaArribo": null,
@@ -210785,13 +210855,6 @@
   },
   {
     "vin": "9BRKB3F3XV8400929",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "NIPPON CAR S.R.L.",
-    "estado": "PENDIENTE"
-  },
-  {
-    "vin": "9BRKB3F31V8400060",
     "fechaCarga": null,
     "fechaArribo": null,
     "dealer": "NIPPON CAR S.R.L.",
@@ -267547,6 +267610,34 @@
     "estado": "EN VIAJE"
   },
   {
+    "vin": "8AJBA3CD6T8011725",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "TSUYOI S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "8AJHA3AV6V4631586",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "TSUYOI S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "9BRAA8AF0V3040614",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "TSUYOI S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
+    "vin": "9BRKZAAG7V0779140",
+    "fechaCarga": "19/12/2026",
+    "fechaArribo": null,
+    "dealer": "TSUYOI S.A.",
+    "estado": "EN VIAJE"
+  },
+  {
     "vin": "8AJAA3AV2V4200423",
     "fechaCarga": null,
     "fechaArribo": null,
@@ -267555,13 +267646,6 @@
   },
   {
     "vin": "8AJAA3AV6V4200408",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "TSUYOI S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
-    "vin": "8AJBA3CD6T8011725",
     "fechaCarga": null,
     "fechaArribo": null,
     "dealer": "TSUYOI S.A.",
@@ -267617,13 +267701,6 @@
     "estado": "PENDIENTE"
   },
   {
-    "vin": "8AJHA3AV6V4631586",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "TSUYOI S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
     "vin": "8AJJB3DD0T4263405",
     "fechaCarga": null,
     "fechaArribo": null,
@@ -267645,13 +267722,6 @@
     "estado": "PENDIENTE"
   },
   {
-    "vin": "9BRAA8AF0V3040614",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "TSUYOI S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
     "vin": "9BRAA8AF3V3032426",
     "fechaCarga": null,
     "fechaArribo": null,
@@ -267660,13 +267730,6 @@
   },
   {
     "vin": "9BRAA8AF4V3040857",
-    "fechaCarga": null,
-    "fechaArribo": null,
-    "dealer": "TSUYOI S.A.",
-    "estado": "PENDIENTE"
-  },
-  {
-    "vin": "9BRKZAAG7V0779140",
     "fechaCarga": null,
     "fechaArribo": null,
     "dealer": "TSUYOI S.A.",
